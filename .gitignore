@@ -91,6 +91,7 @@ tmp/
 temp/
 *.tmp
 *.bak
+*.bak.*
 *.orig
 *.backup
 
